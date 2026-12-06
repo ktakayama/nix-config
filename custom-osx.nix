@@ -20,6 +20,7 @@ in
     fvm
     rustup
     terraform-ls
+    cloudflared
 
     # macos
     reattach-to-user-namespace
